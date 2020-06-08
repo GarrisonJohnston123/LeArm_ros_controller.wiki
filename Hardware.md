@@ -7,5 +7,6 @@ This page details all the hardware needed to control the robot in ROS using this
 | The main robot arm, gripper, and actuators used for the project | ![LeArm](https://cdn.shopify.com/s/files/1/0084/2799/5187/products/LeArm_2_2048x2048.jpg?v=1564655407) | HiWonder | [LeArm](https://www.hiwonder.hk/products/learm-hiwonder-smart-6dof-robotic-arm) | $189.99 | 1 |
 | 16-Channel 12-bit PWM/Servo Shield | ![PWM Shield](https://cdn-shop.adafruit.com/970x728/1411-02.jpg) | Adafruit | [1411](https://www.adafruit.com/product/1411) | $17.50 | 1 |
 | Arduino compatible microcontroller | ![Arduino](https://cdn-shop.adafruit.com/970x728/2488-09.jpg) | Adafruit | [2488](https://www.adafruit.com/product/2488) | $17.50 | 1 |
-
+| Power supply | ![Power Supply](https://cdn-shop.adafruit.com/970x728/1448-08.jpg)| Adafruit |[1448](https://www.adafruit.com/product/1448) | $14.95 | 1 |
+| Power supply to servo shield adapter | ![adapter](https://cdn-shop.adafruit.com/970x728/368-03.jpg) | Adafruit | [368](https://www.adafruit.com/product/368) |$2.00 | 1 |
 
