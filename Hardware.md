@@ -10,3 +10,8 @@ This page details all the hardware needed to control the robot in ROS using this
 | Power supply | ![Power Supply](https://cdn-shop.adafruit.com/970x728/1448-08.jpg)| Adafruit |[1448](https://www.adafruit.com/product/1448) | $14.95 | 1 |
 | Power supply to servo shield adapter | ![adapter](https://cdn-shop.adafruit.com/970x728/368-03.jpg) | Adafruit | [368](https://www.adafruit.com/product/368) |$2.00 | 1 |
 
+## Setup
+### Assembling the LeArm
+The LeArm manufacturer has a great video detailing how to assemble the robot. The video can be found below.
+
+[![](http://img.youtube.com/vi/8U6sWG6N5w8/0.jpg)](http://www.youtube.com/watch?v=8U6sWG6N5w8 "LeArm assembly")
