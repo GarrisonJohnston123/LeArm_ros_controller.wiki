@@ -8,10 +8,16 @@ This page details all the hardware needed to control the robot in ROS using this
 | 16-Channel 12-bit PWM/Servo Shield | ![PWM Shield](https://cdn-shop.adafruit.com/970x728/1411-02.jpg) | Adafruit | [1411](https://www.adafruit.com/product/1411) | $17.50 | 1 |
 | Arduino compatible microcontroller | ![Arduino](https://cdn-shop.adafruit.com/970x728/2488-09.jpg) | Adafruit | [2488](https://www.adafruit.com/product/2488) | $17.50 | 1 |
 | Power supply | ![Power Supply](https://cdn-shop.adafruit.com/970x728/1448-08.jpg)| Adafruit |[1448](https://www.adafruit.com/product/1448) | $14.95 | 1 |
-| Power supply to servo shield adapter | ![adapter](https://cdn-shop.adafruit.com/970x728/368-03.jpg) | Adafruit | [368](https://www.adafruit.com/product/368) |$2.00 | 1 |
+| Power supply to servo shield adapter | ![adapter](https://cdn-shop.adafruit.com/970x728/368-03.jpg) | Adafruit | [368](https://www.adafruit.com/product/368) | $2.00 | 1 |
 
 ## Setup
 ### Assembling the LeArm
-The LeArm manufacturer has a great video detailing how to assemble the robot. The video can be found below.
+The LeArm manufacturer has a great video detailing how to assemble the robot. The video can be found by clicking on the image below. 
 
 [![](http://img.youtube.com/vi/8U6sWG6N5w8/0.jpg)](http://www.youtube.com/watch?v=8U6sWG6N5w8 "LeArm assembly")
+
+The end of the video shows how to assemble the provided controller. However, this package uses the Adafruit METRO 328 controller paired with an adafruit servo shield (see the [Bill of Materials](#bill-of-materials) section). The steps to set up this controller can be found in the coming sections.
+
+### Assembling the Servo Shield 
+Adafruit has a great set of assembly instructions for the servo shield used in this package. The instructions can be found here: https://learn.adafruit.com/adafruit-16-channel-pwm-slash-servo-shield/assembly  
+ 
