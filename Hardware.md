@@ -25,6 +25,6 @@ First, mount the servo shield to the controller and then attach the power supply
 
 ## Photos
 <img src="https://github.com/GarrisonJohnston123/LeArm_ros_controller/wiki/Images/controller.jpg" alt="Controller" width="80%">
-
+<img src="https://github.com/GarrisonJohnston123/LeArm_ros_controller/wiki/Images/robot.jpg" alt="Controller" width="80%">
      
  
