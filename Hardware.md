@@ -24,7 +24,7 @@ Adafruit has a great set of assembly instructions for the servo shield used in t
 First, mount the servo shield to the controller and then attach the power supply adapter by cutting two small pieces of wire and inserting them into the screw terminals on both the power supply adapter and the servo shield. Next, insert the servo connectors into the servo shield. There are sixteen servo slots on the shield numbered 0 through 15. Make sure to wire the servo closest to the base (the yaw joint) to slot 0 and then, counting from the base to the gripper, wire each servo sequentially until the gripper is inserted into slot 5. Lastly, insert the power supply provided in the LeArm kit into the power supply adapter and connect the microcontroller to your computer using a micro-usb cable.
 
 ## Photos
-![Controller](https://github.com/GarrisonJohnston123/LeArm_ros_controller/wiki/Images/Controller.jpeg)
+<img src="https://github.com/vu-arma-dev/mfg-matsim/wiki/snake_ex.JPG" alt="snake_ex.JPG" width="80%">
 
      
  
